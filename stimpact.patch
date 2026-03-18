@@ -1,0 +1,9 @@
+diff --git a/staging_drill_fixture/buggy_retry.py b/staging_drill_fixture/buggy_retry.py
+index 2e2cbaa..84d4422 100644
+--- a/staging_drill_fixture/buggy_retry.py
++++ b/staging_drill_fixture/buggy_retry.py
+@@ -1,3 +1,3 @@
+ def read_retry_after(headers: dict[str, str]) -> int:
+-    value = headers["retry_after_seconds"]
++    value = headers["Retry-After"]
+     return int(value)
